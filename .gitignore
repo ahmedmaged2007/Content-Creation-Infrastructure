@@ -1,0 +1,30 @@
+# أسرار ومفاتيح — عمرها ما تترفع
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# مخرجات ثقيلة
+projects/
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.mkv
+*.png
+*.jpg
+*.jpeg
+*.webp
+!assets/*.png
+!assets/*.jpg
+
+# ملفات الأنظمة والأدوات
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
